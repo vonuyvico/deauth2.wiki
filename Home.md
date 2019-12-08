@@ -2,7 +2,12 @@
 <pre>Written by Protocleus@Von</pre>
 
 This page provides/covers most of DeauTH2's capabilities.
+## Installation
 
+`$ git clone https://github.com/vonuyvico/deauth2.git`<br>
+`$ cd deauth2`<br>
+`$ chmod +x deauth2.sh`<br>
+`$ chmod +x dmon.sh `<br>
 ## 1) Run by typing these in the terminal
 `cd deauth2`<br>
 `./deauth2.sh`
@@ -39,7 +44,7 @@ This page provides/covers most of DeauTH2's capabilities.
 ***
 
 # What to do after deauthenticating
-
+## Option 1
 ### <i>You will see that you aren't connected to a WiFi network anymore, it's because you have enabled monitor mode a while ago, to disable, type in
 `airmon-ng stop (interface+mon)`<br><br>
 <b>WHERE interface = wlan, if interface is not wlan, DO NOT ADD 'mon' ANYMORE, for instance,<br>
@@ -50,6 +55,14 @@ DO NOT ADD 'mon' ANYMORE, BECAUSE IT WILL MAKE IT 'mon0mon' </b>
 
 ***
 
-# You need to type this code to enable NetworkManager after killing it a while ago
+### You need to type this code to enable NetworkManager after killing it a while ago
 `sudo service network-manager start` or without 'sudo'<br><br>
 ![](https://user-images.githubusercontent.com/58622633/70383137-bd5dab80-191d-11ea-8bc8-71a653832a55.png)
+
+## Option 2
+### Run this on your terminal (assuming you have installed and cloned this repo correctly)
+`./dmon.sh`
+
+![](https://user-images.githubusercontent.com/58622633/70384534-b8f0bd00-1934-11ea-96e8-b96073962efb.png)
+
+![](https://user-images.githubusercontent.com/58622633/70384535-ba21ea00-1934-11ea-9cc9-8dc33f55941b.png)
